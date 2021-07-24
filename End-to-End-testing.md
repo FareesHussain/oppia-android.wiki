@@ -63,3 +63,9 @@ Now to run the test we use the adb [am instrument](https://developer.android.com
     ```
     adb shell am instrument -w org.oppia.android.app.instrumentation/androidx.test.runner.AndroidJUnitRunner
     ```
+
+
+### How to create a new Testsuite
+Writing tests for a new Testsuite involves creating a kt_android_library and a android_binary for the Testsuite
+1. Creating the kt_android_library for the testsuite in Build.bazel of "/instrumentation/src/javatest/org/oppia/android/instrumentation"
+2. Creating the android_binary for the testuite in Build.bazel of "/instrumentation/"
