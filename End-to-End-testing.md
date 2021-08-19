@@ -71,5 +71,6 @@ The android_binary of a test suite generates a test apk with the same name as th
     ```
 
 
-### How to create a new test suite
-Each test suite uses the macro [oppia_instrumentation_test](https://github.com/oppia/oppia-android/blob/develop/instrumentation/oppia_instrumentation_test.bzl#L7) which generates the necessary targets required for each test suite.
+### Guidelines for e2e tests
+1. Each test suite uses the macro [oppia_instrumentation_test](https://github.com/oppia/oppia-android/blob/develop/instrumentation/oppia_instrumentation_test.bzl#L7) which generates the necessary targets required for each test suite.
+2. Create a helper function if any new UI Automator function is used and it uses values like package id or timeout.
