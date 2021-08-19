@@ -54,7 +54,7 @@ The android_binary of a test suite generates a test apk with the same name as th
 
 #### Steps to run the tests
 
-1. Build the BaseTest android_binary from the instrumentation module
+1. Build the oppia_test and test suite android_binary from the instrumentation module
     ```
     bazel build :oppia_test && bazel build //instrumentation/src/javatests/org/oppia/android/instrumentation/player:ExplorationPlayerTestBinary
     ```
