@@ -9,7 +9,7 @@ These tests are written under the instrumentation module and don’t have Gradle
 
 ```
 instrumentation/ -- android test binaries for each test suite.
-`-- src -- AndroidManifest.xml to use the TestApplication from the java sourceset
+`-- src
     |-- java
     |   `-- org
     |       `-- oppia
@@ -40,7 +40,13 @@ The android_binary of a test suite generates a test apk with the same name as th
     ```
     export PATH=/home/<username>/Android/Sdk/platform-tools:$PATH
     ``` 
-3. java version 8 (Optional, only for uiautomatorviewer)
+3. download and install [test-services-1.1.0.apk](https://mvnrepository.com/artifact/androidx.test.services/test-services/1.1.0) and [orchestrator-1.1.0.apk](https://mvnrepository.com/artifact/androidx.test/orchestrator/1.1.0) in the emulator. (run command in the directory where both apk are downloaded)
+    ```
+    adb install -r test-services-1.1.0.apk && adb install -r orchestrator-1.1.0.apk
+    ```
+
+4. java version 8 (Optional, only for uiautomatorviewer)
+
     ```
     java -version
     ```
